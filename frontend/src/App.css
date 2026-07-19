@@ -1,0 +1,230 @@
+.app {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+
+.app-header h1 {
+  font-size: 1.7rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin: 0 0 4px;
+}
+
+.app-header p {
+  color: var(--cor-texto-suave);
+  margin: 0 0 24px;
+}
+
+.tabs {
+  display: flex;
+  gap: 4px;
+  border-bottom: 1px solid var(--cor-borda);
+  margin-bottom: 24px;
+}
+
+.tab {
+  background: none;
+  border: none;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--cor-texto-suave);
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transform: translateY(1px);
+}
+
+.tab:hover {
+  color: var(--cor-texto);
+}
+
+.tab-ativa {
+  color: var(--cor-primaria);
+  border-bottom-color: var(--cor-primaria);
+}
+
+.card {
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  box-shadow: var(--sombra);
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  font-size: 1.05rem;
+  margin: 0 0 14px;
+}
+
+.card h2:not(:first-child) {
+  margin-top: 28px;
+}
+
+.formulario {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: flex-end;
+  margin-bottom: 8px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1 1 200px;
+}
+
+.campo-curto {
+  flex: 0 1 130px;
+}
+
+.campo label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--cor-texto-suave);
+}
+
+.campo input,
+.campo select {
+  padding: 9px 10px;
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background: var(--cor-superficie);
+  color: var(--cor-texto);
+}
+
+.formulario button {
+  padding: 10px 18px;
+  background: var(--cor-primaria);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.formulario button:hover:not(:disabled) {
+  background: var(--cor-primaria-escura);
+}
+
+.formulario button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.tabela th,
+.tabela td {
+  text-align: left;
+  padding: 9px 8px;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.tabela th {
+  color: var(--cor-texto-suave);
+  font-weight: 600;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.tabela tfoot td {
+  font-weight: 700;
+  border-top: 2px solid var(--cor-borda);
+  border-bottom: none;
+}
+
+.botao-excluir {
+  background: none;
+  border: 1px solid var(--cor-despesa);
+  color: var(--cor-despesa);
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+.botao-excluir:hover:not(:disabled) {
+  background: var(--cor-erro-fundo);
+}
+
+.botao-excluir:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.etiqueta {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.etiqueta-receita {
+  background: #e2f1ec;
+  color: var(--cor-receita);
+}
+
+.etiqueta-despesa {
+  background: #f6e5e0;
+  color: var(--cor-despesa);
+}
+
+.saldo-positivo {
+  color: var(--cor-receita);
+  font-weight: 700;
+}
+
+.saldo-negativo {
+  color: var(--cor-despesa);
+  font-weight: 700;
+}
+
+.mensagem-vazia {
+  color: var(--cor-texto-suave);
+  font-size: 0.9rem;
+}
+
+.mensagem-erro {
+  background: var(--cor-erro-fundo);
+  color: var(--cor-erro-texto);
+  padding: 9px 12px;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  margin: 10px 0;
+}
+
+.mensagem-aviso {
+  background: var(--cor-aviso-fundo);
+  color: var(--cor-aviso-texto);
+  padding: 9px 12px;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  margin: 10px 0;
+}
+
+@media (max-width: 560px) {
+  .formulario {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .campo-curto {
+    flex-basis: auto;
+  }
+
+  .formulario button {
+    width: 100%;
+  }
+}
